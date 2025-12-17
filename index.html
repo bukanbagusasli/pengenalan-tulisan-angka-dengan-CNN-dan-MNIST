@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Pengenalan Angka Tulisan Tangan (CNN)</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+        <h1>✍️ Pengenalan Angka Tulisan Tangan</h1>
+        <p class="subtitle">
+            Menggunakan <b>Convolutional Neural Network (CNN)</b> dan Dataset MNIST
+        </p>
+
+        <div class="card">
+            <canvas id="canvas" width="280" height="280"></canvas>
+
+            <div class="buttons">
+                <button class="btn primary" onclick="predict()">Prediksi</button>
+                <button class="btn danger" onclick="clearCanvas()">Hapus</button>
+                <button class="btn toggle" onclick="toggleMode()">🌙 / ☀️</button>
+            </div>
+
+            <div id="result">Hasil Prediksi: -</div>
+        </div>
+        <div class="chart">
+            <div class="bar" data-label="0"></div>
+            <div class="bar" data-label="1"></div>
+            <div class="bar" data-label="2"></div>
+            <div class="bar" data-label="3"></div>
+            <div class="bar" data-label="4"></div>
+            <div class="bar" data-label="5"></div>
+            <div class="bar" data-label="6"></div>
+            <div class="bar" data-label="7"></div>
+            <div class="bar" data-label="8"></div>
+            <div class="bar" data-label="9"></div>
+        </div>
+
+
+        <footer>
+            <p>© 2025 | Sistem Cerdas – CNN MNIST</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
